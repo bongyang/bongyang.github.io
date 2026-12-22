@@ -1,6 +1,7 @@
 {
   "_readme": "All visible text on the site lives in this file. Links inside text use [label](https://url). Entries in \"todos\" are reminders for the site owner and are never shown on the page.",
   "todos": [
+    "TODO: Award on the Impact page (impact.items[1]): name the project it was given for, and add a link if there is one.",
     "TODO: Check the wording of impact.items[0].text and the impact.project section (timeline, outputs, tagline, workshop size). They were summarised from the Horizon CDT page and should be confirmed by the site owner.",
     "TODO: The Horizon CDT page spells the brand 'Semaduh Valley' and the village both 'Semadoh' and 'Semaduh'. The site uses 'Long Semadoh' for the village and 'Semaduh Valley' for the brand; correct if needed.",
     "TODO: Map markers for Sibu, Butuan and Gadong are placed at town level (approximate), not at exact campus locations.",
@@ -14,7 +15,7 @@
     "TODO: The three small Publications photos (publications.photoBreaks) are 800px copies; originals would help.",
     "TODO: 'Rethinking Good in AI for Good' (bong2026rethinking): add page numbers once the IS2026 proceedings are published. Venue from https://naixus.net/ai4sdg2026/ (AI4SDG 2026 workshop, co-located with the 29th International Multiconference IS2026, 9 Oct 2026, Jozef Stefan Institute, Ljubljana). Title follows the PDF; the workshop page lists it as 'Rethinking the ‘Good’ in AI for Good'.",
     "TODO: Check the new Service photo captions: the AE4AI launch photo (4th ASEF Higher Education InnoLab; year and place not stated, the board shows the Fudan University logo) and the PDC 2024 dinner photo (captioned only as PDC 2024).",
-    "TODO: Check the SARI section on the Impact page (impact.items[1]): figures are from the IRC report page; 'My part included…' is written from earlier notes (classification of project records by theme and intervention type, stakeholder survey analysis)."
+    "TODO: Check the SARI section on the Impact page (impact.items[2]): figures are from the IRC report page; 'My part included…' is written from earlier notes (classification of project records by theme and intervention type, stakeholder survey analysis)."
   ],
   "nav": [
     {
@@ -109,6 +110,7 @@
         "title": "Digital inclusion and subsistence marketplaces",
         "description": "AI and digital inclusion with underserved communities, digital appropriation in subsistence marketplaces, and digital entrepreneurship ecosystems.",
         "publications": [
+          "haryati2026affective",
           "bong2026mapping",
           "bong2026two",
           "bong2026reimagining",
@@ -251,6 +253,12 @@
           "label": "Read about the project at Horizon CDT",
           "url": "https://cdt.horizon.ac.uk/yang-bong-large-impact-grant/"
         }
+      },
+      {
+        "meta": "Award · December 2026",
+        "title": "Most Impactful Research Project",
+        "text": "Awarded by Birmingham Newman University.",
+        "wide": true
       },
       {
         "meta": "Innovation Research Caucus · October 2026",
@@ -490,12 +498,14 @@
       {
         "place": "Birmingham Newman University",
         "dates": "May 2026 – Present",
-        "text": "Leading and delivering undergraduate modules across marketing, digital marketing and entrepreneurship.",
+        "text": "Leading and delivering undergraduate modules across marketing, management and business analytics.",
         "topics": [
           "Principles of Marketing",
           "Digital Marketing",
-          "Entrepreneurship and Innovation",
-          "Relationship Marketing"
+          "Relationship Marketing",
+          "Market-Focused Management",
+          "Organisational and Team Management",
+          "Business and Data Analytics"
         ]
       },
       {
@@ -743,8 +753,8 @@
       }
     },
     "teaching": {
-      "teaser": "Marketing, entrepreneurship and machine learning, at Birmingham Newman and Nottingham.",
-      "description": "Teaching by Dr Yang Bong in marketing, digital marketing, entrepreneurship and machine learning at Birmingham Newman University and the University of Nottingham.",
+      "teaser": "Marketing, management, analytics and machine learning, at Birmingham Newman and Nottingham.",
+      "description": "Teaching by Dr Yang Bong in marketing, digital marketing, management, analytics and machine learning at Birmingham Newman University and the University of Nottingham.",
       "image": {
         "src": "assets/img/banner/2024-pdc-ethnography",
         "widths": [
