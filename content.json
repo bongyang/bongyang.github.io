@@ -880,6 +880,19 @@
         "positionMobile": "57% 45%"
       },
       {
+        "src": "assets/img/banner/2026-perth-talk",
+        "widths": [
+          800,
+          1600,
+          2400
+        ],
+        "width": 2400,
+        "height": 1600,
+        "alt": "Yang Bong speaking at a lectern beside an Asia-Europe Foundation banner, with a slide behind reading ‘Treat communities as co-creators’ and ‘Sustain partnerships beyond the grant’.",
+        "position": "58% 40%",
+        "positionMobile": "60% 40%"
+      },
+      {
         "src": "assets/img/banner/2026-nottingham-speaking",
         "widths": [
           800,
