@@ -1,7 +1,6 @@
 {
   "_readme": "All visible text on the site lives in this file. Links inside text use [label](https://url). Entries in \"todos\" are reminders for the site owner and are never shown on the page.",
   "todos": [
-    "TODO: Award on the Impact page (impact.items[1]): name the project it was given for, and add a link if there is one.",
     "TODO: Check the wording of impact.items[0].text and the impact.project section (timeline, outputs, tagline, workshop size). They were summarised from the Horizon CDT page and should be confirmed by the site owner.",
     "TODO: The Horizon CDT page spells the brand 'Semaduh Valley' and the village both 'Semadoh' and 'Semaduh'. The site uses 'Long Semadoh' for the village and 'Semaduh Valley' for the brand; correct if needed.",
     "TODO: Map markers for Sibu, Butuan and Gadong are placed at town level (approximate), not at exact campus locations.",
@@ -15,7 +14,7 @@
     "TODO: The three small Publications photos (publications.photoBreaks) are 800px copies; originals would help.",
     "TODO: 'Rethinking Good in AI for Good' (bong2026rethinking): add page numbers once the IS2026 proceedings are published. Venue from https://naixus.net/ai4sdg2026/ (AI4SDG 2026 workshop, co-located with the 29th International Multiconference IS2026, 9 Oct 2026, Jozef Stefan Institute, Ljubljana). Title follows the PDF; the workshop page lists it as 'Rethinking the ‘Good’ in AI for Good'.",
     "TODO: Check the new Service photo captions: the AE4AI launch photo (4th ASEF Higher Education InnoLab; year and place not stated, the board shows the Fudan University logo) and the PDC 2024 dinner photo (captioned only as PDC 2024).",
-    "TODO: Check the SARI section on the Impact page (impact.items[2]): figures are from the IRC report page; 'My part included…' is written from earlier notes (classification of project records by theme and intervention type, stakeholder survey analysis)."
+    "TODO: Check the SARI section on the Impact page (impact.items[3]): figures are from the IRC report page; 'My part included…' is written from earlier notes (classification of project records by theme and intervention type, stakeholder survey analysis)."
   ],
   "nav": [
     {
@@ -255,6 +254,43 @@
         }
       },
       {
+        "meta": "International Association of Universities · Perth, November 2026",
+        "title": "AI for Whose Good? At the IAU General Conference",
+        "text": "How should universities decide whose good their AI work serves? This white paper, which I led with seven co-authors from the ASEFInnoLab7 programme, proposes a framework in which underserved communities define what ‘good’ means and judge whether it has been achieved. It was launched with the other ASEFInnoLab7 white papers at the IAU 17th General Conference, ‘The Value of Universities in the Era of AI’, hosted by Murdoch University, where I joined the panel on the role of universities in advancing AI for the common good.",
+        "link": {
+          "label": "Read the white paper (PDF)",
+          "url": "assets/papers/bong2026ai-for-whose-good.pdf"
+        },
+        "wide": true,
+        "photos": [
+          {
+            "src": "assets/img/banner/2026-perth-launch-panel",
+            "widths": [
+              800,
+              1600,
+              2400
+            ],
+            "width": 2400,
+            "height": 1600,
+            "position": "60% 55%",
+            "alt": "Yang Bong giving a thumbs-up on a five-person panel, beneath a screen titled ‘What is the Role of Universities in Advancing AI for the Common Good?’",
+            "caption": "Launch of the ASEFInnoLab7 white papers, Murdoch University, Perth"
+          },
+          {
+            "src": "assets/img/banner/2026-iau-perth",
+            "widths": [
+              800,
+              1600
+            ],
+            "width": 1600,
+            "height": 1204,
+            "position": "50% 52%",
+            "alt": "Yang Bong with four colleagues in front of the stage at the IAU 2026 General Conference, under screens reading ‘The Value of Universities in the Era of AI’.",
+            "caption": "IAU 17th General Conference, ‘The Value of Universities in the Era of AI’, Murdoch University, Perth · Nov 2026"
+          }
+        ]
+      },
+      {
         "meta": "Award · December 2026",
         "title": "Most Impactful Research Project",
         "text": "Awarded by Birmingham Newman University.",
@@ -489,7 +525,7 @@
         11.5
       ]
     },
-    "intro": "From the highlands of Borneo to the agricultural landscape of the UK."
+    "intro": "From the highlands of Borneo to UK agriculture and a global universities conference in Perth."
   },
   "teaching": {
     "heading": "Teaching",
@@ -742,7 +778,7 @@
     },
     "impact": {
       "teaser": "Community co-design in the Lun Bawang highlands of Sarawak, agricultural investment landscape in the UK, and Asia–Europe collaboration on AI for sustainable development.",
-      "description": "Impact work by Dr Yang Bong: community co-design in the Lun Bawang highlands of Sarawak, UK agricultural research infrastructure and the AE4AI Network.",
+      "description": "Impact work by Dr Yang Bong: community co-design in the Lun Bawang highlands of Sarawak, AI for good at the IAU General Conference, UK agricultural research infrastructure and the AE4AI Network.",
       "image": {
         "src": "assets/img/impact/semadoh-highlands",
         "width": 800,

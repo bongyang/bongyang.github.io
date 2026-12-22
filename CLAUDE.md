@@ -90,7 +90,9 @@ section (Nov 2026 restructure), plain HTML/CSS/vanilla JS, no build step, hosted
   field), schema.org JSON-LD injected by `structuredData()`.
 - Impact items: first is the dark lead (Long Semadoh, followed by the project
   block); `wide: true` makes a full-width section (SARI report, facts from the
-  IRC report page). Page intro: `impact.intro`.
+  IRC report page); optional `photos` adds a photo or rotating banner. Page
+  intro: `impact.intro`. Keep the award directly after the AI for Good/IAU
+  item (owner's choice) and its text as it is.
 - Facts in `impact.project` come from the Horizon CDT page
   (https://cdt.horizon.ac.uk/yang-bong-large-impact-grant/); do not embellish.
 - Each page preloads `content.json`, `publications.json` and its hero photo
