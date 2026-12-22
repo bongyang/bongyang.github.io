@@ -577,3 +577,11 @@ a.metarow:hover .metarow__line { opacity: 1; }
 .impact__item--wide { grid-column: 1 / -1; padding: 1.75rem 1.5rem; border-top: 3px solid var(--accent); margin-top: 1.5rem; }
 .page .impact__item--wide h2 { font-size: 1.625rem; font-weight: 400; }
 .impact__item--wide p:not(.label) { font: 400 1.125rem/1.6 var(--serif); max-width: 46rem; }
+/* one small photo beside the text (award) */
+.impact__photo { margin: 1.25rem 0 0; }
+.impact__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: var(--pos, 50% 50%); border-radius: 2px; background: var(--paper-deep); }
+.impact__photo figcaption { margin-top: .5rem; font-size: .8125rem; line-height: 1.4; color: var(--muted); }
+@media (min-width: 48rem) {
+  .impact__item--photo { display: grid; grid-template-columns: minmax(0, 1fr) 18rem; gap: 2rem; align-items: center; }
+  .impact__photo { margin: 0; }
+}

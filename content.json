@@ -295,6 +295,18 @@
         "meta": "Award · December 2026",
         "title": "Most Impactful Research Project",
         "text": "Awarded by Birmingham Newman University.",
+        "photo": {
+          "src": "assets/img/banner/2026-newman-award",
+          "widths": [
+            800,
+            1600
+          ],
+          "width": 1600,
+          "height": 1200,
+          "position": "92% 50%",
+          "alt": "Octagonal glass trophy engraved ‘Birmingham Newman University, Staff Awards 2026, Most Impactful Research Project and/or Scholarly Activity Intervention’.",
+          "caption": "Birmingham Newman University Staff Awards 2026"
+        },
         "wide": true
       },
       {

@@ -402,12 +402,13 @@
   };
   body.impact = function (c) {
     return '<div class="impact">' + c.impact.items.map(function (it, i) {
-      return '<article class="impact__item' + (i === 0 ? ' impact__item--lead' : '') + (it.wide ? ' impact__item--wide' : '') + '">' +
+      return '<article class="impact__item' + (i === 0 ? ' impact__item--lead' : '') + (it.wide ? ' impact__item--wide' : '') + (it.photo ? ' impact__item--photo' : '') + '">' + (it.photo ? '<div>' : '') +
         '<p class="label">' + esc(it.meta) + '</p><h2>' + esc(it.title) + '</h2><p>' + rich(it.text) + '</p>' +
         (it.links || (it.link ? [it.link] : [])).map(function (l) {
           return l.url ? '<p>' + link(l.url, esc(l.label) + icon('arrow'), 'more') + '</p>' : '';
         }).join('') +
         (it.photos && it.photos.length ? photoBreak(it.photos, c.labels) : '') +
+        (it.photo ? '</div><figure class="impact__photo">' + pic(it.photo, '(min-width: 48rem) 40rem, 125vw') + capHtml(it.photo) + '</figure>' : '') +
         '</article>' + (i === 0 && c.impact.project ? projectHtml(c.impact.project, c.impact.map) : '');
     }).join('') + '</div>';
   };
