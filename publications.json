@@ -21,8 +21,8 @@
     "pages": "Article 5",
     "publisher": "",
     "doi": "",
-    "url": "https://digitalcommons.lmu.edu/subsistencemarketplaces/vol2/iss1/5",
-    "bibtex": "@article{haryati2026affective,\n  title   = {Affective Orchestration: An Exploratory Process Model of Relational Coordination in Subsistence Marketplaces},\n  author  = {Haryati, Novi and Bong, Yang},\n  journal = {Subsistence Marketplaces},\n  volume  = {2},\n  number  = {1},\n  pages   = {Article 5},\n  month   = dec,\n  year    = {2026},\n  url     = {https://digitalcommons.lmu.edu/subsistencemarketplaces/vol2/iss1/5}\n}"
+    "url": "https://digitalcommons.lmu.edu/subsistencemarketplaces/vol2/iss1/5/",
+    "bibtex": "@article{haryati2026affective,\n  title   = {Affective Orchestration: An Exploratory Process Model of Relational Coordination in Subsistence Marketplaces},\n  author  = {Haryati, Novi and Bong, Yang},\n  journal = {Subsistence Marketplaces},\n  volume  = {2},\n  number  = {1},\n  pages   = {Article 5},\n  month   = dec,\n  year    = {2026},\n  url     = {https://digitalcommons.lmu.edu/subsistencemarketplaces/vol2/iss1/5/}\n}"
   },
   {
     "key": "bong2026whose",
@@ -70,8 +70,8 @@
     "pages": "27–37",
     "publisher": "Asia-Europe Foundation (ASEF)",
     "doi": "",
-    "url": "assets/papers/bong2026ai-for-whose-good.pdf",
-    "bibtex": "@incollection{bong2026whose,\n  title     = {AI for Whose Good? A Governance Framework for University Investment in AI with Underserved Communities},\n  author    = {Bong, Yang and Sailaja, Neelima and Chen, Minjia and Annamali, Devisakti and Tada, Jin and Cellérier, Leïla and Iqbal, Muhammad Zahid and Pitogo, Vicente},\n  booktitle = {ASEFInnoLab7 White Papers: The Role of Universities in Advancing AI for Good},\n  editor    = {Tózsa, Réka and Rivera, Claudio and Cachapero, Cleo},\n  pages     = {27--37},\n  year      = {2026},\n  publisher = {Asia-Europe Foundation (ASEF)},\n  isbn      = {978-981-94-8358-7},\n  url       = {assets/papers/bong2026ai-for-whose-good.pdf}\n}"
+    "url": "https://asef.org/wp-content/uploads/2026/12/261130_innolab7-wp-02.pdf",
+    "bibtex": "@incollection{bong2026whose,\n  title     = {AI for Whose Good? A Governance Framework for University Investment in AI with Underserved Communities},\n  author    = {Bong, Yang and Sailaja, Neelima and Chen, Minjia and Annamali, Devisakti and Tada, Jin and Cellérier, Leïla and Iqbal, Muhammad Zahid and Pitogo, Vicente},\n  booktitle = {ASEFInnoLab7 White Papers: The Role of Universities in Advancing AI for Good},\n  editor    = {Tózsa, Réka and Rivera, Claudio and Cachapero, Cleo},\n  pages     = {27--37},\n  year      = {2026},\n  publisher = {Asia-Europe Foundation (ASEF)},\n  isbn      = {978-981-94-8358-7},\n  url       = {https://asef.org/wp-content/uploads/2026/12/261130_innolab7-wp-02.pdf}\n}"
   },
   {
     "key": "bong2026mapping",
