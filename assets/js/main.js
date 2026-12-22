@@ -404,7 +404,9 @@
     return '<div class="impact">' + c.impact.items.map(function (it, i) {
       return '<article class="impact__item' + (i === 0 ? ' impact__item--lead' : '') + (it.wide ? ' impact__item--wide' : '') + '">' +
         '<p class="label">' + esc(it.meta) + '</p><h2>' + esc(it.title) + '</h2><p>' + rich(it.text) + '</p>' +
-        (it.link && it.link.url ? '<p>' + link(it.link.url, esc(it.link.label) + icon('arrow'), 'more') + '</p>' : '') +
+        (it.links || (it.link ? [it.link] : [])).map(function (l) {
+          return l.url ? '<p>' + link(l.url, esc(l.label) + icon('arrow'), 'more') + '</p>' : '';
+        }).join('') +
         (it.photos && it.photos.length ? photoBreak(it.photos, c.labels) : '') +
         '</article>' + (i === 0 && c.impact.project ? projectHtml(c.impact.project, c.impact.map) : '');
     }).join('') + '</div>';

@@ -89,8 +89,8 @@ section (Nov 2026 restructure), plain HTML/CSS/vanilla JS, no build step, hosted
   panel (`<details>`, APA built by `apa()`, raw BibTeX from the `bibtex`
   field), schema.org JSON-LD injected by `structuredData()`.
 - Impact items: first is the dark lead (Long Semadoh, followed by the project
-  block); `wide: true` makes a full-width section (SARI report, facts from the
-  IRC report page); optional `photos` adds a photo or rotating banner. Page
+  block); `wide: true` makes a full-width section (SARI, facts from the
+  SARI 2026 and IRC reports); `link` or a `links` list; optional `photos` adds a photo or rotating banner. Page
   intro: `impact.intro`. Keep the award directly after the AI for Good/IAU
   item (owner's choice) and its text as it is.
 - Facts in `impact.project` come from the Horizon CDT page

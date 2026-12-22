@@ -14,7 +14,7 @@
     "TODO: The three small Publications photos (publications.photoBreaks) are 800px copies; originals would help.",
     "TODO: 'Rethinking Good in AI for Good' (bong2026rethinking): add page numbers once the IS2026 proceedings are published. Venue from https://naixus.net/ai4sdg2026/ (AI4SDG 2026 workshop, co-located with the 29th International Multiconference IS2026, 9 Oct 2026, Jozef Stefan Institute, Ljubljana). Title follows the PDF; the workshop page lists it as 'Rethinking the ‘Good’ in AI for Good'.",
     "TODO: Check the new Service photo captions: the AE4AI launch photo (4th ASEF Higher Education InnoLab; year and place not stated, the board shows the Fudan University logo) and the PDC 2024 dinner photo (captioned only as PDC 2024).",
-    "TODO: Check the SARI section on the Impact page (impact.items[3]): figures are from the IRC report page; 'My part included…' is written from earlier notes (classification of project records by theme and intervention type, stakeholder survey analysis)."
+    "TODO: Check the SARI section on the Impact page (impact.items[3]): figures are from the IRC report page and the SARI 2026 report; 'My part included…' is written from earlier notes (classification of project records by theme and intervention type, stakeholder survey analysis)."
   ],
   "nav": [
     {
@@ -127,13 +127,14 @@
         "title": "Machine learning for social good",
         "description": "Machine learning and data analytics for social-science research, including innovation in agriculture research and household energy.",
         "publications": [
+          "macmillan2026state",
           "tiwasing2026strategic",
           "bong2026multi"
         ],
         "short": "Machine learning",
         "current": [
           "Poverty amidst abundance: tackling energy poverty in the UK through machine learning and a marketplace literacy intervention",
-          "[Strategic Priorities for Agricultural Research Infrastructure Investment](https://ircaucus.ac.uk/publications/strategic-priorities-for-agricultural-research-infrastructure-investment/): report published; journal article in preparation"
+          "[State of Agricultural Research & Innovation (SARI)](https://www.ag-impact.org/sari) and [Strategic Priorities for Agricultural Research Infrastructure Investment](https://ircaucus.ac.uk/publications/strategic-priorities-for-agricultural-research-infrastructure-investment/): reports published; journal article in preparation"
         ]
       },
       {
@@ -297,13 +298,19 @@
         "wide": true
       },
       {
-        "meta": "Innovation Research Caucus · October 2026",
-        "title": "Strategic priorities for UK agricultural research infrastructure",
-        "text": "Funded by the ESRC through the Innovation Research Caucus, this study asked where the UK should invest in agricultural research infrastructure. It analysed £1.2 billion of funding across 2,131 projects, alongside a national infrastructure directory, a survey of 604 stakeholders, and interviews and workshops. The report sets out four investment propositions (Preserve, Predict, Ground and Connect). My part included classifying the UK’s agricultural research projects by research theme and type of intervention, using rule-based and AI-assisted text classification, and analysing the stakeholder survey.",
-        "link": {
-          "label": "Read the report (IRC Report No. 083)",
-          "url": "https://ircaucus.ac.uk/publications/strategic-priorities-for-agricultural-research-infrastructure-investment/"
-        },
+        "meta": "Ag.Impact and the Innovation Research Caucus · October 2026",
+        "title": "State of Agricultural Research & Innovation (SARI)",
+        "text": "Where does public money for UK agricultural research go, and what do farmers and researchers expect from it? SARI, led by Ag.Impact, analysed £1.2 billion of funding across 2,131 projects, alongside a survey of 604 stakeholders, interviews and workshops. A companion report, funded by the ESRC through the Innovation Research Caucus, draws on the same evidence and a national infrastructure directory to ask where the UK should invest in research infrastructure. It sets out four investment propositions (Preserve, Predict, Ground and Connect). My part included classifying the UK’s agricultural research projects by research theme and type of intervention, using rule-based and AI-assisted text classification, and analysing the stakeholder survey.",
+        "links": [
+          {
+            "label": "Explore the SARI report and data",
+            "url": "https://www.ag-impact.org/sari"
+          },
+          {
+            "label": "Read the infrastructure report (IRC Report No. 083)",
+            "url": "https://ircaucus.ac.uk/publications/strategic-priorities-for-agricultural-research-infrastructure-investment/"
+          }
+        ],
         "wide": true
       },
       {
